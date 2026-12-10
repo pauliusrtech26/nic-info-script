@@ -11,3 +11,11 @@ PowerShell skriptas, kuris parodo kompiuterio tinklo parametrus: adapterius, MAC
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\nic-info.ps1
 ```
+
+## Linux skriptas: linux-nic-info.sh
+
+Skriptas parodo Linux kompiuterio tinklo informaciją: sąsajas, IP adresus, maršrutus, DNS serverius ir atvirus portus.
+
+Kaip naudoti:
+
+Atsisiųsk failą linux-nic-info.sh, leisk jį vykdyti su komanda chmod +x linux-nic-info.sh ir paleisk su komanda ./linux-nic-info.sh
